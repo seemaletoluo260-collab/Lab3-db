@@ -1,1 +1,2 @@
-
+DECIMAL(10,2) is a fixed-point numeric data type that stores numbers with exactly 2 digits after the decimal point. The first number, 10, is the total number of digits allowed, and the second number, 2, means that 2 of those digits are reserved for the fractional part. It is preferred over FLOAT for currency values because DECIMAL stores values exactly, which avoids rounding errors that can happen with floating-point numbers. This makes it much safer for money amounts such as prices and totals.
+The NOT NULL constraint ensures that a column must always contain a value. If a row is inserted without a value for that column, the database will reject it. This helps maintain data quality by preventing missing or empty values in important fields.
